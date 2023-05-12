@@ -51,3 +51,11 @@ module.exports = function filterSzones(req, data){
 
 res.render('index', {smartzones: filters(req, data)});
 ```
+
+### Toevoeging Progressive enhancement
+
+Om meer in de gewoonte komen van progressive enhancement gebruiken, probeerde ik het toe te passen op de nieuwe filter functie. Na hier wat meer onderzoek over te doen, realiseerde ik me dat ik de oplossing eigenlijk al had ingebouwd maar andersom. Namelijk een if statement in javascript waarmee ik de classlist verander als deze een bepaalde class heeft. Het originele filter element was automatisch verstopt en maakte gebruik van JS om dit te weergeven, door dit simpelweg om te draaien is het element met progressive enhancement gebouwd. Wat er nu namelijk gebeurt als je geen JS actief hebt is dat het hele filter wordt weergeven met volledige functionaliteit aangezien het verder alleen HTML is.
+
+### Site met JS uit
+
+![image](https://github.com/MokhtarAkle/performance-matters-optimized-website/assets/45001009/876cb8de-6d1b-411a-9c5f-b9157af7d38d)
