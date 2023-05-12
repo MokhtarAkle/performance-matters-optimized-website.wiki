@@ -85,3 +85,7 @@ function filterTest(){
   filterTest();
 }
 ```
+
+
+### Sorteer 
+Voor het sorteren hoefen we niet al te veel te veranderen. Tijdens de vorige sprint was er al het basis gezet namelijk. Ik moet tijdens deze sprint der voor zorgen dat het er via de API afhandelingen worden gedaan + de knop alleen wat mooier maken.
