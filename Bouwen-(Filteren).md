@@ -10,6 +10,8 @@ Mijn volgende doel was dus het veranderen van het object naar een bruikbaar arra
 ``` res.render('index', Object.fromEntries(Object.entries(data).filter(([word]) => word.town == "Amsterdam"))); ```
 Na een console.log uit te voeren realiseerde ik me dat Object.entries een key, value pair teruggaf terwijl ik in dit geval alleen de values nodig had. Gelukkig bestaat Object.values ook, een functie die me de data gaf zoals terug te vinden is de API. Ik dacht dat ik hier op kon filteren maar het bleek dat ik nog niet helemaal in de goede plaats zat. Object.values gaf namelijk een object terug met daarin de array smartzones. Door gebruik te maken van data.smartzones kreeg ik de correcte array terug.
 
+Bronnen: https://masteringjs.io/tutorials/fundamentals/filter-object https://stackoverflow.com/questions/5072136/javascript-filter-for-objects
+
 ### Filters en modules
 
 Omdat ik nu de correcte array terug kreeg, kon ik beginnen met de filter functie toe passen in combinatie met queries. Ik had nog een filter er in staan van mijn client side implementatie van het filter, deze kon ik gebruiken nadat ik de name en wat waardes had veranderd. Vervolgens was het een kwestie van vergelijken tussen de gegeven queries en de gegeven data. Hier heb ik gebruik gemaakt van .includes om te checken of de opgehaalde data dezelfde string heeft als de gegeven query. Omdat size een int is en geen string moest ik hier gebruik maken van == om de waardes gelijk te stellen. 
